@@ -51,7 +51,11 @@ Credentials, emergency experience, office facilities, and patient reviews should
  A family-friendly emergency dentist often provides child-focused care, pain management options, flexible scheduling, and a welcoming environment that helps reduce anxiety for patients of all ages.
 
 **Your Healthy Smile Dentists**
+
 154 Bennett Rd, St Clair
+
 NSW 2759, Australia
+
 +61296706991
-https://i.postimg.cc/g0sXtJBk/yhs-gmb-ss.png
+
+![emergency dentist near me](https://i.postimg.cc/g0sXtJBk/yhs-gmb-ss.png)
