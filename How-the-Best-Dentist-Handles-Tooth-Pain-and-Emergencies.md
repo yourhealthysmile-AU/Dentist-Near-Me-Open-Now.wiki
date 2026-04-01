@@ -110,5 +110,4 @@ Tooth pain and dental emergencies can be disruptive and stressful, but the right
 154 Bennett Rd, St Clair
 NSW 2759, Australia
 +61296706991
-
-https://i.postimg.cc/nzpyDkvy/yhs-gmb-ss.png
+![best dentist near me](https://i.postimg.cc/nzpyDkvy/yhs-gmb-ss.png)
